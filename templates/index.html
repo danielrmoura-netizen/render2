@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pesquisa Profissional - Python e POO</title>
+
+<!-- Fonte moderna -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+        background: linear-gradient(135deg, #fdfcfb, #e2d1c3);
+        color: #333;
+        line-height: 1.8;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: 60px auto;
+        padding: 50px;
+        border-radius: 20px;
+        background: rgba(255, 255, 255, 0.25);
+        backdrop-filter: blur(15px);
+        box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+        text-align: center;
+        font-size: 2.8rem;
+        color: #a67c52;
+        margin-bottom: 50px;
+    }
+
+    h2 {
+        font-size: 2rem;
+        color: #5a4e3c;
+        margin-bottom: 20px;
+        border-bottom: 2px solid rgba(255,255,255,0.3);
+        padding-bottom: 10px;
+    }
+
+    p {
+        margin-bottom: 25px;
+        font-size: 1.05rem;
+        text-align: justify;
+    }
+
+    .section {
+        margin-bottom: 50px;
+        padding: 30px;
+        border-radius: 20px;
+        background: rgba(255,255,255,0.35);
+        backdrop-filter: blur(15px);
+        box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .section:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    }
+
+    .buttons {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        margin-top: 20px;
+    }
+
+    .btn {
+        padding: 15px 35px;
+        border-radius: 50px;
+        border: 2px solid #d3c9b8;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        background: #fff;
+        color: #5a4e3c;
+    }
+
+    .btn:hover {
+        background: #f5f0e6;
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    footer {
+        text-align: center;
+        margin-top: 50px;
+        font-size: 0.9rem;
+        color: #888;
+    }
+
+    /* Responsivo */
+    @media (max-width: 768px) {
+        .container {
+            margin: 20px;
+            padding: 30px;
+        }
+        .buttons {
+            flex-direction: column;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🌐 Pesquisa Completa: Python e POO</h1>
+
+    <!-- Mensagem dinâmica do Flask -->
+    <div style="text-align:center; margin-bottom:40px; font-weight:600; color:#5a4e3c;">
+        {{ mensagem }}
+    </div>
+
+    <!-- Seção 1 -->
+    <div class="section" id="python">
+        <h2>O que é Python?</h2>
+        <p>
+            Python é uma linguagem de programação moderna, clara e eficiente. É utilizada para criar sistemas, sites, automações, análise de dados, inteligência artificial e aplicações complexas. Sua sintaxe simples permite que iniciantes aprendam rapidamente, enquanto profissionais desenvolvem projetos robustos.
+        </p>
+        <p>
+            Possui uma grande comunidade e diversas bibliotecas que aumentam sua versatilidade, como NumPy, Pandas, Matplotlib e frameworks como Flask e Django.
+        </p>
+        <div class="buttons">
+            <a href="#para-que" class="btn">Próxima Seção</a>
+            <a href="https://www.python.org/doc/" target="_blank" class="btn">Documentação Python</a>
+        </div>
+    </div>
+
+    <!-- Seção 2 -->
+    <div class="section" id="para-que">
+        <h2>Para que serve Python?</h2>
+        <p>
+            Python é usado em desenvolvimento web, automação, ciência de dados, machine learning, criação de jogos e aplicações empresariais. Frameworks como Flask e Django facilitam a criação de sites e sistemas complexos, enquanto bibliotecas de IA e análise de dados permitem processar grandes volumes de informação com eficiência.
+        </p>
+        <div class="buttons">
+            <a href="#vantagens" class="btn">Próxima Seção</a>
+        </div>
+    </div>
+
+    <!-- Seção 3 -->
+    <div class="section" id="vantagens">
+        <h2>Vantagens de usar Python</h2>
+        <p>
+            Python oferece fácil aprendizado, sintaxe clara, alta produtividade e compatibilidade multiplataforma. Seu código limpo e organizado facilita a manutenção e reduz erros. Além disso, sua comunidade ativa garante suporte, tutoriais e pacotes atualizados.
+        </p>
+        <div class="buttons">
+            <a href="#poo" class="btn">Próxima Seção</a>
+        </div>
+    </div>
+
+    <!-- Seção 4 -->
+    <div class="section" id="poo">
+        <h2>Programação Orientada a Objetos (POO)</h2>
+        <p>
+            POO organiza o código em objetos com atributos e métodos, permitindo modularidade e escalabilidade. Python implementa POO com classes, herança, encapsulamento e polimorfismo, facilitando a manutenção e evolução de projetos.
+        </p>
+        <div class="buttons">
+            <a href="#vantagens-poo" class="btn">Próxima Seção</a>
+        </div>
+    </div>
+
+    <!-- Seção 5 -->
+    <div class="section" id="vantagens-poo">
+        <h2>Vantagens da POO</h2>
+        <p>
+            POO melhora organização, facilita reutilização de código, aumenta a produtividade e torna projetos grandes mais gerenciáveis. Com Python, POO garante sistemas escaláveis, limpos e eficientes, valorizados pelo mercado profissional.
+        </p>
+        <div class="buttons">
+            <a href="#python" class="btn">Voltar ao Início</a>
+        </div>
+    </div>
+
+    <footer>Desenvolvido com Python + Flask 💻</footer>
+</div>
+
+</body>
+</html>
